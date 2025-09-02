@@ -1,2 +1,2 @@
 # ObsidianNotes
-All Obsidian notes
+All Obsidian notes recreational and for school
