@@ -1,0 +1,2 @@
+# ObsidianNotes
+All Obsidian notes
